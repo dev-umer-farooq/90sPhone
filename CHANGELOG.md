@@ -6,6 +6,17 @@ All notable changes to this project are documented here. The format follows
 
 ## [Unreleased]
 
+## [0.2.0] - 2026-12-02
+
+### Added
+- **Drive**: a free, endless world to roam. First choose a vehicle (car, taxi, ambulance, fire
+  truck, school bus, truck, tractor, digger) and, for most, its colour. Then drive with a big
+  steering wheel and one big pedal through towns, parks, farms, forests, deserts, snowfields and
+  beaches. A few slow cars and animals that step aside, stars to scoop up, and a button per
+  vehicle (horn, siren, water spray, digging arm). Bumping anything is a soft "boing"; nothing
+  can break or be lost.
+- `scripts/sounds/make_sounds.py` makes the game's sound effects from nothing but maths.
+
 ## [0.1.1] - 2026-12-01
 
 ### Added
@@ -46,6 +57,7 @@ First public release.
 - Setup scripts (`doctor`, `build`, `install`, `family`, `videos`, `unlock`) and a guide that
   lets Claude Code set a phone up end to end.
 
-[Unreleased]: https://github.com/dev-umer-farooq/90sPhone/compare/v0.1.1...HEAD
+[Unreleased]: https://github.com/dev-umer-farooq/90sPhone/compare/v0.2.0...HEAD
+[0.2.0]: https://github.com/dev-umer-farooq/90sPhone/compare/v0.1.1...v0.2.0
 [0.1.1]: https://github.com/dev-umer-farooq/90sPhone/compare/v0.1.0...v0.1.1
 [0.1.0]: https://github.com/dev-umer-farooq/90sPhone/releases/tag/v0.1.0

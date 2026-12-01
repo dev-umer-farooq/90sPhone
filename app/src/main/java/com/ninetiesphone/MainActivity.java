@@ -214,6 +214,8 @@ public class MainActivity extends Activity {
                 startActivity(new Intent(this, VideoListActivity.class));
             });
         }
+        addTile("Drive", new Ui.TextIcon("\uD83D\uDE97", Color.WHITE), Color.parseColor("#4F5BD5"),
+                v -> startActivity(new Intent(this, DriveActivity.class)));
         addTile("Numbers", new Ui.TextIcon("123", Color.WHITE), Color.parseColor("#2FA36B"),
                 v -> startActivity(new Intent(this, LearnActivity.class).putExtra("mode", "numbers")));
         addTile("Letters", new Ui.TextIcon("ABC", Color.WHITE), Color.parseColor("#7C5CE0"),

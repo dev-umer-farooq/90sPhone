@@ -62,6 +62,7 @@ over USB. Every step is also a plain script you can run yourself.
 |---|---|
 | 📞 **Pretend calls** | A button per person. It rings, "answers", and a voice says hello with pauses so the child can talk back. No real call is ever placed. |
 | 🎬 **My videos** | Your own clips as big thumbnails. Swipe for the next one, one pause button, one slider. |
+| 🚗 **Drive** | Pick a vehicle first (car, taxi, ambulance, fire truck, school bus, truck, tractor or digger, most in any colour), then roam a free, endless world with a big steering wheel and one big pedal. Towns, parks, farms, forests, deserts, snow and beaches; a few slow cars and animals that step aside; stars to scoop up. Each vehicle has its own button: sirens, a water spray, a digging arm. Bumping anything is a soft "boing" and nothing breaks. |
 | 🔢 **Numbers, Letters** | Tap and hear: 0 to 10, and "A for Apple" with a bouncing picture. |
 | 🐘 **Animals** | Real photos and real recordings of twelve animals. |
 | ⭐ **Shapes** | "Where is the star?" with three big shapes. Nothing is ever "wrong". |
@@ -86,6 +87,8 @@ over USB. Every step is also a plain script you can run yourself.
 ## Screenshots
 
 <p align="center">
+<img src="docs/screenshots/picker.png" width="180" alt="Choosing a vehicle: an ambulance on the platform, eight vehicles to pick from">
+<img src="docs/screenshots/drive.png" width="180" alt="Driving a car through a town with a farm, collecting stars">
 <img src="docs/screenshots/shapes.png" width="180" alt="Shapes game">
 <img src="docs/screenshots/balloons.png" width="180" alt="Balloons game">
 <img src="docs/screenshots/chat.png" width="180" alt="Pretend voice-note chat">
@@ -131,7 +134,7 @@ Download `90sPhone-vX.Y.Z.apk` from [Releases](https://github.com/dev-umer-faroo
 and give it to the install script:
 
 ```bash
-scripts/install.sh --lock ~/Downloads/90sPhone-v0.1.1.apk
+scripts/install.sh --lock ~/Downloads/90sPhone-v0.2.0.apk
 ```
 
 Releases and your own builds share one signing key, so you can update from either to the

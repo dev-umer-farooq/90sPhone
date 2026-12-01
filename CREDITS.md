@@ -36,6 +36,11 @@ their originals.
 All other sounds (ring tone, pop, chime, xylophone notes) were generated for this project and
 are covered by the MIT licence. The recordings were trimmed and their volume evened out.
 
+The driving game's sound effects (`beep`, `vroom`, `ding`, `boing`, `siren`, `whoop`, `honk`, `toot`,
+`clank`, and more) are generated from plain maths by `scripts/sounds/make_sounds.py`, so there is
+nothing to credit. The vehicles, buildings, trees and animals in that game are drawn in code; the
+animal sounds are the recordings credited above.
+
 ## Spoken words (`app/src/main/assets/voice/`)
 
 Every word the games say, and the built-in caller lines, were generated with

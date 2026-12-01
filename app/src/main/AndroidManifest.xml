@@ -50,6 +50,7 @@
         <activity android:name=".LearnActivity" android:screenOrientation="portrait" />
         <activity android:name=".ShapesActivity" android:screenOrientation="portrait" />
         <activity android:name=".BalloonActivity" android:screenOrientation="portrait" />
+        <activity android:name=".DriveActivity" android:screenOrientation="portrait" />
         <activity android:name=".DrawActivity" android:screenOrientation="portrait" />
         <activity android:name=".RecordActivity" android:screenOrientation="portrait" />
         <activity android:name=".MusicActivity" android:screenOrientation="portrait" />

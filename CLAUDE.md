@@ -79,6 +79,7 @@ Package `com.ninetiesphone`, under `app/src/main/java/com/ninetiesphone/`.
 | `Sound`, `Speaker` | Plays bundled sounds; `say()` plays the word's clip from `assets/voice`, else text-to-speech. |
 | `LearnActivity` | Numbers, Letters and Animals (three modes of one screen). Word lists are at the top. |
 | `ShapesActivity`, `BalloonActivity`, `DrawActivity`, `MusicActivity` | The games. `Shapes` holds the outline drawings. |
+| `DriveActivity`, `Vehicles`, `Scenery`, `Rides` | The free-roam driving game: a vehicle picker, then an endless top-down world made of blocks between roads (each block is always the same town, park, farm, forest, desert, snow or beach, chosen by a hash of its coordinates). `Vehicles` and `Scenery` paint the vehicles, buildings, trees and animals into cached bitmaps once, so drawing a frame is only bitmap blits: keep it that way, because per-frame shaders and big paths are slow on budget phones. `Rides` holds the colour palette, the star and the confetti. Sound effects come from `scripts/sounds/make_sounds.py`. |
 | `ChatActivity` | The pretend voice-note chat. |
 | `FakeCallActivity` | The pretend call. |
 | `VideoListActivity`, `PlayerActivity` | "My videos" (reads `Movies/90sPhone` on the phone). |
