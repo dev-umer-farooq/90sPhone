@@ -1,0 +1,36 @@
+name: Bug report
+description: Something does not work as described
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks! Please don't include a real child's name, photo or voice.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What you did, what you expected, what happened instead.
+    validations:
+      required: true
+  - type: input
+    id: phone
+    attributes:
+      label: Phone and Android version
+      placeholder: "e.g. Samsung Galaxy A12, Android 11"
+    validations:
+      required: true
+  - type: dropdown
+    id: lock
+    attributes:
+      label: Strong lock
+      options:
+        - "On (installed with --lock)"
+        - "Off"
+    validations:
+      required: true
+  - type: textarea
+    id: doctor
+    attributes:
+      label: Output of scripts/doctor.sh
+      render: text

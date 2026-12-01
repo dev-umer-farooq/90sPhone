@@ -1,0 +1,10 @@
+{
+  "child": "Sam",
+  "people": [
+    { "name": "Mum", "voice": "female" },
+    { "name": "Dad", "voice": "male" },
+    { "name": "Grandma", "voice": "female" }
+  ],
+  "videoMinutes": 20,
+  "appMinutes": 30
+}

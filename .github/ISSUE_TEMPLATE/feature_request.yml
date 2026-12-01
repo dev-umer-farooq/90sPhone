@@ -1,0 +1,15 @@
+name: Idea
+description: A new game, a translation, or something that would help families
+labels: [enhancement]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: The idea
+      description: What should the child or the parent be able to do?
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why it helps

@@ -1,0 +1,16 @@
+# Build output
+build/
+.gradle/
+local.properties
+*.apk
+*.aab
+*.keystore
+*.jks
+
+# Your family's own names, photos, voices and videos never belong in the repository
+my-family/
+my-videos/
+
+.DS_Store
+.idea/
+*.iml

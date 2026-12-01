@@ -1,0 +1,26 @@
+name: Phone report
+description: Tell us how 90sPhone behaves on your phone (works great or not)
+labels: [phone-report]
+body:
+  - type: input
+    id: phone
+    attributes:
+      label: Phone and Android version
+      placeholder: "e.g. Xiaomi Redmi 9, Android 10"
+    validations:
+      required: true
+  - type: checkboxes
+    id: works
+    attributes:
+      label: What works
+      options:
+        - label: Install and strong lock
+        - label: Home and Recents are blocked in kid mode
+        - label: Sound in games, calls and chat
+        - label: Recording voices
+        - label: Videos play smoothly
+        - label: scripts/unlock.sh gives the phone back
+  - type: textarea
+    id: notes
+    attributes:
+      label: Anything odd?
