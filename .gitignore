@@ -6,6 +6,8 @@ local.properties
 *.aab
 *.keystore
 *.jks
+# The one key that is meant to be shared (see app/signing/README.md)
+!app/signing/90sphone.jks
 
 # Your family's own names, photos, voices and videos never belong in the repository
 my-family/

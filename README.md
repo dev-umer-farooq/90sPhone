@@ -95,8 +95,11 @@ over USB. Every step is also a plain script you can run yourself.
 
 ## Quick start
 
-**You need:** a computer with JDK 17, the Android SDK and `adb`; an Android 8+ phone with
-[USB debugging](https://developer.android.com/studio/debug/dev-options) on.
+**You need:** an Android 8+ phone with
+[USB debugging](https://developer.android.com/studio/debug/dev-options) on, and a computer
+with [`adb`](https://developer.android.com/tools/releases/platform-tools) (`brew install
+android-platform-tools` on a Mac). To build the app yourself you also need JDK 17 and the
+Android SDK; to use a downloaded release you don't.
 
 ### With Claude Code (recommended)
 
@@ -114,13 +117,25 @@ phone.
 
 ```bash
 scripts/doctor.sh                          # checks the computer and the phone; changes nothing
-scripts/build.sh                           # or download the APK from Releases
+scripts/build.sh                           # build the app (skip if you downloaded it)
 scripts/install.sh --lock                  # install and switch on the strong lock
 scripts/family.sh                          # optional: send ./my-family (names, photos, voices)
 scripts/videos.sh ~/Videos/kid --shrink    # optional: your videos, made phone-sized
 ```
 
 Then choose a parent PIN on the phone.
+
+### Without building
+
+Download `90sPhone-vX.Y.Z.apk` from [Releases](https://github.com/dev-umer-farooq/90sPhone/releases)
+and give it to the install script:
+
+```bash
+scripts/install.sh --lock ~/Downloads/90sPhone-v0.1.1.apk
+```
+
+Releases and your own builds share one signing key, so you can update from either to the
+other later without losing anything on the phone.
 
 ## Everything personal is optional
 

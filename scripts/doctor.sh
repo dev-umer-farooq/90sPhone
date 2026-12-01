@@ -4,9 +4,12 @@ source "$(dirname "$0")/_common.sh"
 ok=1
 say() { printf '%-28s %s\n' "$1" "$2"; }
 
-if command -v java >/dev/null 2>&1; then say "Java" "$(java -version 2>&1 | head -1)"; else say "Java" "MISSING (JDK 17 needed)"; ok=0; fi
-if [ -n "${ANDROID_HOME:-}" ] && [ -d "$ANDROID_HOME" ]; then say "Android SDK" "$ANDROID_HOME"; else say "Android SDK" "ANDROID_HOME is not set"; ok=0; fi
-if command -v adb >/dev/null 2>&1; then say "adb" "$(adb version | head -1)"; else say "adb" "MISSING"; ok=0; fi
+# Run java rather than look for it: macOS has a placeholder `java` that is found but cannot run.
+# Java and the SDK are only needed to build; a downloaded APK installs with adb alone.
+build_ok=1
+if java -version >/dev/null 2>&1; then say "Java" "$(java -version 2>&1 | head -1)"; else say "Java" "not found (JDK 17, only needed to build)"; build_ok=0; fi
+if [ -n "${ANDROID_HOME:-}" ] && [ -d "$ANDROID_HOME" ]; then say "Android SDK" "$ANDROID_HOME"; else say "Android SDK" "not found (only needed to build)"; build_ok=0; fi
+if command -v adb >/dev/null 2>&1; then say "adb" "$(adb version | head -1)"; else say "adb" "MISSING (install Android platform-tools)"; ok=0; fi
 if command -v ffmpeg >/dev/null 2>&1; then say "ffmpeg (optional)" "found"; else say "ffmpeg (optional)" "not found; only needed for videos.sh --shrink"; fi
 
 n=$(adb devices 2>/dev/null | awk 'NR>1 && $2=="device"' | wc -l | tr -d ' ')
@@ -23,4 +26,6 @@ if [ "$n" = "1" ]; then
 else
   ok=0
 fi
-[ "$ok" = "1" ] && echo "Ready." || { echo "Not ready: fix the items above."; exit 1; }
+if [ "$ok" != "1" ]; then echo "Not ready: fix the items above."; exit 1; fi
+if [ "$build_ok" = "1" ]; then echo "Ready."
+else echo "Ready to install a downloaded APK (scripts/install.sh --lock <file.apk>). To build it yourself, install the missing items."; fi

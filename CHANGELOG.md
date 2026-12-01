@@ -6,6 +6,25 @@ All notable changes to this project are documented here. The format follows
 
 ## [Unreleased]
 
+## [0.1.1] - 2026-12-01
+
+### Added
+- `scripts/install.sh` takes a downloaded APK (`scripts/install.sh --lock 90sPhone-v0.1.1.apk`),
+  so a phone can be set up with only `adb`, without Java or the Android SDK. `doctor.sh` says
+  so when those are missing.
+
+### Changed
+- Every build is now signed with one shared key kept in the repository
+  (`app/signing/90sphone.jks`), so a phone can update from a downloaded release to your own
+  build and to later releases without uninstalling. The v0.1.0 download was signed with a
+  one-off key: if you installed it, run `scripts/unlock.sh --remove` once, then install this.
+
+### Fixed
+- `scripts/doctor.sh` said "Ready." on a Mac without a working Java (macOS has a placeholder
+  `java` command); it now runs Java to check.
+- The scripts find JDK 17 and the Android SDK in their usual places (Homebrew, Android
+  Studio, Linux packages) when `JAVA_HOME` or `ANDROID_HOME` is not set.
+
 ## [0.1.0] - 2026-12-01
 
 First public release.
@@ -27,5 +46,6 @@ First public release.
 - Setup scripts (`doctor`, `build`, `install`, `family`, `videos`, `unlock`) and a guide that
   lets Claude Code set a phone up end to end.
 
-[Unreleased]: https://github.com/dev-umer-farooq/90sPhone/compare/v0.1.0...HEAD
+[Unreleased]: https://github.com/dev-umer-farooq/90sPhone/compare/v0.1.1...HEAD
+[0.1.1]: https://github.com/dev-umer-farooq/90sPhone/compare/v0.1.0...v0.1.1
 [0.1.0]: https://github.com/dev-umer-farooq/90sPhone/releases/tag/v0.1.0

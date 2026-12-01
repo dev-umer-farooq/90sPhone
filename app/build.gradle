@@ -6,8 +6,18 @@ android {
         applicationId 'com.ninetiesphone'
         minSdk 26
         targetSdk 32
-        versionCode 1
-        versionName '0.1.0'
+        versionCode 2
+        versionName '0.1.1'
+    }
+    // One public key for every build, so releases and your own builds can update each other.
+    // Why it is public: signing/README.md.
+    signingConfigs {
+        debug {
+            storeFile file('signing/90sphone.jks')
+            storePassword '90sphone'
+            keyAlias '90sphone'
+            keyPassword '90sphone'
+        }
     }
     compileOptions {
         sourceCompatibility JavaVersion.VERSION_17

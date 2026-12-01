@@ -36,7 +36,8 @@ to (a) set it up on their phone and (b) customise it. This file tells you how to
    - whether they want the strong lock.
 3. Write `my-family/family.json` and copy photos to `my-family/faces/<name>.<ext>` and
    recordings to `my-family/voices/<name>/<any name>.m4a`. Format: `my-family.example/README.md`.
-4. `scripts/build.sh`.
+4. `scripts/build.sh`. If the parent has no JDK or SDK and doesn't want to install them, use
+   the APK from Releases instead: pass its path to `install.sh` in the next step.
 5. `scripts/install.sh` or `scripts/install.sh --lock`. If setting the device owner fails
    with a message about accounts or users, the phone still has an account: ask the parent to
    remove it and run the script again.
